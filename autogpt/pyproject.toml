@@ -63,7 +63,7 @@ cx-freeze = "7.0.0"
 benchmark = ["agbenchmark"]
 
 [tool.poetry.group.dev.dependencies]
-black = "^23.12.1"
+black = ">=23.12.1,<25.0.0"
 flake8 = "^7.0.0"
 gitpython = "^3.1.32"
 isort = "^5.13.1"
